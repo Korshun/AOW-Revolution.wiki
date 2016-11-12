@@ -9,11 +9,10 @@
 * Shock rifle
 * Grenade launcher (?)
 * Grenades (?)
-* Rocket launcher (?)
 * Tiberium autorifle (?)
 * Timegun (?)
 
-### Add building unit: class (utility guy) / mech / ... (?)
+### Add a building unit: class (utility guy) / mech / ... (?)
 
 ### Add basic constructions:
 * Sandbangs
@@ -25,6 +24,6 @@
 * Caches (?)
 * Portals
 
-All additional constructions will be mentioned in "TODO Planned"
+Any additional constructions will be mentioned in "TODO Planned"
 
 :north_korea: placeholder :north_korea:
