@@ -1,7 +1,6 @@
 (?) - needs discussion.
 
-### Add classes:
-:north_korea: placeholder :north_korea:
+### Add classes
 
 ### Add the following weapons:
 * Artillery cannon
@@ -24,6 +23,8 @@
 * Caches (?)
 * Portals
 
-Any additional constructions will be mentioned in "TODO Planned"
+### Add money
+
+### Add team money (?)
 
 :north_korea: placeholder :north_korea:
