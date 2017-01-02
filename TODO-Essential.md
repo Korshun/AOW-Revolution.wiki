@@ -9,6 +9,7 @@
 * FIND GAUSS RIFLE SPRITES
 * Fix blue repairgun sprites
 * FIND SHOCK RIFLE PUFF SPRITES
+* FIND FSH2 SPRITES FOR GRENADE
 
 ### Add a building unit: class (utility guy) / mech / ... (?)
 
