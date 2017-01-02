@@ -7,13 +7,13 @@
 * Shock rifle
 * Grenades (?)
 * Tiberium autorifle (?)
-* Timegun (?)
+* Timegun
 * FIND GAUSS RIFLE SPRITES
 
 ### Add a building unit: class (utility guy) / mech / ... (?)
 
 ### Add basic constructions:
-* Platforms / steps (?)
+* Platforms / steps
 * Mines
 * Razor wire
 * Turrets (?)
