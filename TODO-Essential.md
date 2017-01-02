@@ -18,7 +18,7 @@
 * Razor wire
 * Turrets (?)
 * Mini-ravens (?)
-* Caches (?)
+* Caches
 * Portals
 
 ### Add team money (?)
