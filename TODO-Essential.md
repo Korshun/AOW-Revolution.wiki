@@ -9,6 +9,7 @@
 * Tiberium autorifle
 * Timegun
 * FIND GAUSS RIFLE SPRITES
+* Fix blue repairgun sprites
 
 ### Add a building unit: class (utility guy) / mech / ... (?)
 
