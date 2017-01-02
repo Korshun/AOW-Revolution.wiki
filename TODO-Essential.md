@@ -21,8 +21,6 @@
 * Caches (?)
 * Portals
 
-### Add money
-
 ### Add team money (?)
 
 :north_korea: placeholder :north_korea:
