@@ -6,7 +6,7 @@
 * Plasma cannon
 * Shock rifle
 * Grenades (not flash)
-* Tiberium autorifle (?)
+* Tiberium autorifle
 * Timegun
 * FIND GAUSS RIFLE SPRITES
 
