@@ -5,7 +5,6 @@
 ### Add the following weapons:
 * Plasma cannon
 * Shock rifle
-* Grenade launcher (?)
 * Grenades (?)
 * Tiberium autorifle (?)
 * Timegun (?)
