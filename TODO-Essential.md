@@ -13,7 +13,6 @@
 ### Add a building unit: class (utility guy) / mech / ... (?)
 
 ### Add basic constructions:
-* Sandbangs
 * Platforms / steps (?)
 * Mines
 * Razor wire
