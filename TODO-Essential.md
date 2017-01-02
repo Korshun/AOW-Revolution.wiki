@@ -5,7 +5,7 @@
 ### Add the following weapons:
 * Plasma cannon
 * Shock rifle
-* Grenades (?)
+* Grenades (not flash)
 * Tiberium autorifle (?)
 * Timegun
 * FIND GAUSS RIFLE SPRITES
