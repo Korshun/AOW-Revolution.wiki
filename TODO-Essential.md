@@ -3,7 +3,6 @@
 ### Add classes
 
 ### Add the following weapons:
-* Plasma cannon
 * Shock rifle
 * Grenades (not flash)
 * Tiberium autorifle
