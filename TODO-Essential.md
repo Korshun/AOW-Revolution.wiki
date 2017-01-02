@@ -3,7 +3,6 @@
 ### Add classes
 
 ### Add the following weapons:
-* Artillery cannon
 * Plasma cannon
 * Shock rifle
 * Grenade launcher (?)
