@@ -8,6 +8,7 @@
 * Grenades (?)
 * Tiberium autorifle (?)
 * Timegun (?)
+* FIND GAUSS RIFLE SPRITES
 
 ### Add a building unit: class (utility guy) / mech / ... (?)
 
