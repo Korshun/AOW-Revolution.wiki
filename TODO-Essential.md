@@ -5,7 +5,7 @@
 ### Add the following weapons:
 * Shock rifle
 * Grenades (not flash)
-* Tiberium autorifle
+* Tiberium autorifle (?)
 * Timegun
 * FIND GAUSS RIFLE SPRITES
 * Fix blue repairgun sprites
@@ -19,7 +19,7 @@
 * Turrets (?)
 * Mini-ravens (?)
 * Caches
-* Portals
+* Portals (?)
 
 ### Add team money (?)
 
