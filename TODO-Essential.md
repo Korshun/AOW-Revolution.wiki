@@ -3,12 +3,12 @@
 ### Add classes
 
 ### Add the following weapons:
-* Shock rifle
 * Grenades (not flash)
 * Tiberium autorifle (?)
 * Timegun
 * FIND GAUSS RIFLE SPRITES
 * Fix blue repairgun sprites
+* FIND SHOCK RIFLE PUFF SPRITES
 
 ### Add a building unit: class (utility guy) / mech / ... (?)
 
