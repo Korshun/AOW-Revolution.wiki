@@ -9,7 +9,6 @@
 * FIND GAUSS RIFLE SPRITES
 * Fix blue repairgun sprites
 * FIND SHOCK RIFLE PUFF SPRITES
-* FIND FSH2 SPRITES FOR GRENADE
 * Fix plasma cannon shots spawning plasma on roofs
 * Fix assault rifle not giving any ammo
 
