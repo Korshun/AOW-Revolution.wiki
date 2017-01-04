@@ -3,10 +3,9 @@
 ### Add classes
 
 ### Add the following weapons:
-* Grenades (not flash)
+* Add grenade throwing to all weapons
 * Tiberium autorifle (?)
 * Timegun
-* FIND GAUSS RIFLE SPRITES
 * Fix blue repairgun sprites
 * Fix plasma cannon shots spawning plasma on roofs
 * Fix assault rifle not giving any ammo
