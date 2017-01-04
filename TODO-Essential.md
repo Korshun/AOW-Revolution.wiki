@@ -15,7 +15,6 @@
 ### Add basic constructions:
 * Platforms
 * Mines
-* Razor wire
 * Turrets (?)
 * Mini-ravens (?)
 * Caches
