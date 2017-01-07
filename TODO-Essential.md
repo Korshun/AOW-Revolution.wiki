@@ -7,6 +7,7 @@
 * Medic
 * Tiberium Harvester
 * Mech Pilot (?)
+* Stealth + Sniper (?)
 
 ### Add the following weapons:
 * Add grenade throwing to all weapons
