@@ -1,6 +1,12 @@
 (?) - needs discussion.
 
 ### Add classes
+* Light Assault
+* Heavy Assault
+* Engineer
+* Medic
+* Tiberium Harvester
+* Mech Pilot
 
 ### Add the following weapons:
 * Add grenade throwing to all weapons
