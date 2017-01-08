@@ -1,4 +1,4 @@
-Here's a list of all random crates and their weights and conditions under which to disable them. `CrateTime` becomes false after 5 minutes since the start of the map.
+Here's a list of all random crates and their weights and conditions under which to disable them. `CrateTime` becomes false after 5 minutes since the start of the map (can be replaced with `Timer() > 5 * 60 * 35`). There are 34 random crates.
 
 ```
 	CrateWeight(CRATE_ARMORUPGRADE, 2.0, GetArmorGrade() >= 5);
